@@ -25,4 +25,4 @@ nix = { version = "0.28", features = ["fs", "resource", "process", "signal", "ui
 object = "0.34"
 procfs = "0.16"
 rustix = { version = "0.38", features = ["thread"] }
-tokio = { version = "1.36", features = ["full"] }
+tokio = { version = "1.38", features = ["full"] }
